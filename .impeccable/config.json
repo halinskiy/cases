@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "/Users/3mpq/case-studies/site/corder/index.html"
+        ],
+        "createdAt": "2026-12-23T08:20:36.304Z",
+        "reason": "agent: техническая страница-источник для Medium Import, Medium берёт только разметку, стили не переносятся"
+      }
+    ]
+  }
+}
